@@ -4,10 +4,10 @@ A two-player Tic-Tac-Toe game built with HTML, CSS and vanilla JavaScript.
 
 ## Features
 
-- Two players alternate between X and O
+- Two players alternate turns as X and O
 - Win detection across all 8 winning lines
-- Winner announcement banner
-- New game and reset controls
+- Winner announcement banner with reset controls
+- Works entirely in the browser — no build step, no dependencies
 
 ## Run locally
 
